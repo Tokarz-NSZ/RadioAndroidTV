@@ -1,0 +1,7 @@
+.gradle/
+.tmp_wrapper_extract/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
